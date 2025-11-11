@@ -1,0 +1,118 @@
+Unit 6 Cable Ties, Sleeves, Ferrules, Cable Glands
+
+6.1.1	Definition of Cable Tie
+6.1.2	Common types of Cable ties
+6.1.3	Applications of Cable ties
+6.1.4	Component Selection Considerations
+6.1.5	Leading Cable Tie Manufacturers
+6.1.6	Effect of Change Review for Cable ties
+6.2.1	Definition of Sleeves
+6.2.2	Classification of Sleeves
+6.2.3	Applications of Sleeves
+6.2.4	Component Selection Considerations for sleeve
+6.2.5	Leading Cable Sleeve Manufacturers
+6.2.6	Effect of Change Review for Sleeves
+6.3.1	Definition of Ferrule
+6.3.2	Classification of cable ferrule
+6.3.3	Applications of cable ferrule
+6.3.4	Component Selection Considerations for Ferrule
+6.3.5	Leading Cable Ferrule Manufacturer
+6.3.6	Effect of Change Review forCable ferrule
+6.4.1	Definition of Cable gland
+6.4.2	Common types of Cable gland
+6.4.3	Applications of Cable gland
+6.4.4	Component considerations for cable gland
+6.4.5	Leading Cable gland Manufacturer
+6.4.6	Effect of Change Review for Cable glands
+6.5.1	Availability and Lead time
+6.5.2	Supplier Qualification Status
+6.5.3	Applicable standards for Cable accessories
+6.5.4	Common Lifecycle Stages
+6.5.5	Reliability & Lifespan Expectations
+6.5.6	Applicable Standards
+6.5.7	Environmental Regulations
+6.5.8	Common Certifications
+
+
+Unit 7 ADC, DAC and Driver
+
+7.0	Introduction
+7.0.1	Why we use ADC & DAC convertor
+7.1	ADC (Analog to Digital Converter):
+7.1.1	Sampling
+7.1.2	Quantization
+7.1.3	Encoding
+7.1.4	Why Need of ADC in electrical circuit
+7.1.5	Types of ADC
+7.1.6	Application of ADC
+7.1.7	Key Parameter for ADC
+7.2	DAC (Digital to Analog Converter)
+7.2.1	Types of DAC
+7.2.2	Application of DAC
+7.2.3	Key Parameter for DAC
+7.3	DRIVERS
+7.3.1	Why Need Driver in electrical circuit
+7.3.2	Types of Driver
+7.3.3	Working principle of LED Driver
+7.3.4	Key Parameter for Driver
+
+
+Unit 8 Gates, Timers and Memories
+
+8.1	Gates
+8.1.1	Why we use Gates
+8.1.2	Application of Gates
+8.1.3	Example: Alarm Systems
+8.1.4	Key Parameter for Gate
+8.2	Timers
+8.2.1	Why Need Timer in electrical circuit
+8.2.2	Types of Timer
+8.2.3	Application of Timer
+8.2.4	Key Parameter for Timer
+8.3	Memories
+8.3.1	Types of Memories
+8.3.2	Application of Memories
+8.3.3	Key Parameter for Memories
+
+
+Unit 9 Socket, Clips, Chargers, Power Cords and Batteries
+ 9.1	Socket
+ 9.1.1	Socket Definition
+ 9.1.2	Basic Structure
+ 9.1.3	Types of Sockets
+ 9.1.4	Key Characteristics
+ 9.2	Plugs
+ 9.2.1	Plugs Definition
+ 9.2.2	Basic Structure
+ 9.2.3	Types of Plugs
+ 9.2.4	Key Characteristics
+ 9.3	Clips
+ 9.3.1	Clips Definition
+ 9.3.2	Basic Structure
+ 9.3.3	Types of Clips
+ 9.3.4	Applications & Use Cases
+ 9.3.5	Key Characteristics
+ 9.4	Power Cord
+ 9.4.1	Power Cord Definition
+ 9.4.2	Basic Structure
+ 9.4.3	Functionality
+ 9.4.4	Types of Power Cord
+ 9.4.5	Key Characteristics
+ 9.4.6	Applications & Use Cases
+ 9.4.7 	Failure Modes & Preventive Actions
+ 9.5	Chargers
+ 9.5.1	Charger Definition
+ 9.5.2	Basic Structure
+ 9.5.3	Functionality
+ 9.5.4	Types of Chargers
+ 9.5.5	Key Characteristics
+ 9.5.6	Applications & Use Cases
+ 9.5.7 	Failure Modes & Preventive Actions
+ 9.6	Batteries
+ 9.6.1	Battery Definition
+ 9.6.2	Basic Structure
+ 9.6.3	Types of Batteries
+ 9.6.4	Key Characteristics
+ 9.6.5	Applications & Use Cases
+ 9.6.6 	Failure Modes & Preventive Actions
+ 9.6.7 	Battery as Dangerous goods
